@@ -1,12 +1,7 @@
 {
   "busy": false,
-  "eventCount": 1,
-  "venues": [
-    {
-      "name": "Rocket Arena",
-      "url": "https://www.rocketarena.com/events/all"
-    }
-  ],
-  "date": "2026-12-11",
-  "checkedAt": "2026-12-11T05:03:54.880391+00:00"
+  "eventCount": 0,
+  "venues": [],
+  "date": "2026-12-12",
+  "checkedAt": "2026-12-12T05:03:33.726261+00:00"
 }
